@@ -54,6 +54,7 @@ Segue abaixo os resultados gerados da previsão de venda para os meses de Junho,
 </tr>
 </tbody>
 </table>
+![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot05.png?raw=true)
 
 
 ## Considerações Finais
