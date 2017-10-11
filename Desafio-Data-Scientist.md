@@ -56,7 +56,32 @@ Segue abaixo os resultados gerados da previsão de venda para os meses de Junho,
 </tbody>
 </table>
 
-
+### Categoria 2
+![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot06.png?raw=true)
+<table style="height: 97px;" width="305">
+<tbody>
+<tr style="height: 24px;">
+<td style="width: 152px; height: 24px;">MES</td>
+<td style="width: 153px; height: 24px;">PREVIS&Atilde;O</td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 152px; height: 24px;">JUN - 2017</td>
+<td style="width: 153px; height: 24px;">7628</td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 152px; height: 24px;">JUL - 2017</td>
+<td style="width: 153px; height: 24px;">7886</td>
+</tr>
+<tr style="height: 25px;">
+<td style="width: 152px; height: 25px;">AGO - 2017</td>
+<td style="width: 153px; height: 25px;">8143</td>
+</tr>
+</tbody>
+</table>
+### Categoria 3
+![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot07.png?raw=true)
+### Categoria 4
+![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot08.png?raw=true)
 
 ## Considerações Finais
 Em futuras análises, seria interessante também considerar variáveis nominais para a determinação das categorias, como “Canais de Venda” e “Forma de Pagamento”, como também informações geográficas de onde cada pedido foi feito, visto que isso pode otimizar a logística dos estoques.
