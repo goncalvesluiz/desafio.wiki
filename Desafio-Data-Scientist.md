@@ -78,10 +78,56 @@ Segue abaixo os resultados gerados da previsão de venda para os meses de Junho,
 </tr>
 </tbody>
 </table>
+
+
 ### Categoria 3
 ![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot07.png?raw=true)
+<table style="height: 97px;" width="305">
+<tbody>
+<tr style="height: 24px;">
+<td style="width: 152px; height: 24px;">MES</td>
+<td style="width: 153px; height: 24px;">PREVIS&Atilde;O</td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 152px; height: 24px;">JUN - 2017</td>
+<td style="width: 153px; height: 24px;">4190</td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 152px; height: 24px;">JUL - 2017</td>
+<td style="width: 153px; height: 24px;">4190</td>
+</tr>
+<tr style="height: 25px;">
+<td style="width: 152px; height: 25px;">AGO - 2017</td>
+<td style="width: 153px; height: 25px;">4190</td>
+</tr>
+</tbody>
+</table>
+
 ### Categoria 4
 ![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot08.png?raw=true)
+
+<table style="height: 97px; width: 305px;">
+<tbody>
+<tr style="height: 24px;">
+<td style="width: 152px; height: 24px;">MES</td>
+<td style="width: 153px; height: 24px;">PREVIS&Atilde;O</td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 152px; height: 24px;">JUN - 2017</td>
+<td style="width: 153px; height: 24px;">5585</td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 152px; height: 24px;">JUL - 2017</td>
+<td style="width: 153px; height: 24px;">6025</td>
+</tr>
+<tr style="height: 25px;">
+<td style="width: 152px; height: 25px;">AGO - 2017</td>
+<td style="width: 153px; height: 25px;">6500</td>
+</tr>
+</tbody>
+</table>
+
+
 
 ## Considerações Finais
 Em futuras análises, seria interessante também considerar variáveis nominais para a determinação das categorias, como “Canais de Venda” e “Forma de Pagamento”, como também informações geográficas de onde cada pedido foi feito, visto que isso pode otimizar a logística dos estoques.
