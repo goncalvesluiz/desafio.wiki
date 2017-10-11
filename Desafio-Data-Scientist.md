@@ -4,6 +4,7 @@ O objetivo desse estudo é analisar dados históricos de vendas, agrupar os prod
 
 ## Dados
 A primeira etapa do estudo é realizar uma análise exploratória da fonte de dados, reconhecer a estrutura, o tipo e o significado de cada variável é essencial antes de qualquer modelagem.
+![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/summary.png?raw=true)
 
 ## Tratamento dos dados
 Com isso, os dados foram filtrados para considerar apenas os registros cujo process_status, fosse igual a “processado”, excluindo-se assim pedidos cancelados que não representariam uma venda de fato.
