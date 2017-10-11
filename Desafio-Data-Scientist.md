@@ -34,6 +34,7 @@ Devido as característica e tamanho da série temporal, o modelo utilizado foi o
 Segue abaixo os resultados gerados da previsão de venda para os meses de Junho, Julho e Agosto de 2017 para cada uma das categorias.
 
 ### Categoria 1
+![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot05.png?raw=true)
 <table style="height: 97px;" width="305">
 <tbody>
 <tr style="height: 24px;">
@@ -54,7 +55,7 @@ Segue abaixo os resultados gerados da previsão de venda para os meses de Junho,
 </tr>
 </tbody>
 </table>
-![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot05.png?raw=true)
+
 
 
 ## Considerações Finais
