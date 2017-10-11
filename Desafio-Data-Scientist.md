@@ -34,24 +34,26 @@ Devido as característica e tamanho da série temporal, o modelo utilizado foi o
 Segue abaixo os resultados gerados da previsão de venda para os meses de Junho, Julho e Agosto de 2017 para cada uma das categorias.
 
 ### Categoria 1
-Dados Observados:
-MÊS	VENDAS
-jun/16	366
-jul/16	470
-ago/16	334
-set/16	856
-out/16	608
-nov/16	931
-dez/16	773
-jan/17	643
-fev/17	493
-mar/17	623
-abr/17	340
-mai/17	677
-Previsão
-jun/17	518
-jul/17	843
-ago/17	840
+<table style="height: 97px;" width="305">
+<tbody>
+<tr style="height: 24px;">
+<td style="width: 152px; height: 24px;">MES</td>
+<td style="width: 153px; height: 24px;">PREVIS&Atilde;O</td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 152px; height: 24px;">JUN - 2017</td>
+<td style="width: 153px; height: 24px;">518</td>
+</tr>
+<tr style="height: 24px;">
+<td style="width: 152px; height: 24px;">JUL - 2017</td>
+<td style="width: 153px; height: 24px;">843</td>
+</tr>
+<tr style="height: 25px;">
+<td style="width: 152px; height: 25px;">AGO - 2017</td>
+<td style="width: 153px; height: 25px;">840</td>
+</tr>
+</tbody>
+</table>
 
 
 ## Considerações Finais
