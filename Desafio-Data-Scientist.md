@@ -13,9 +13,16 @@ Foram considerados apenas os dados no intervalo de Junho de 2016 a Maio de 2017,
 Para o agrupamento dos dados foi utilizada a função kmeans do R.
 O k-means é um algoritmo de Clustering que divide as observações em K grupos de acordo com a similaridade e a distância entre os dados, por padrão é utilizada a distância euclidiana.
 Para encontrar o valor mais apropriado de K foi utilizada a função kmeansruns() e o valor “bestk”.
+Para este estudo foi utilizado k=4, portanto teremos 4 categorias.
 Uma outra forma de classificar dados, é através de um agrupamento hierárquico, onde podemos visualizar os dados em um dendograma. É possível realizar essa classificação no R através da função hclust(). Porém para essa análise foi mais adequado o agrupamento do algoritmo k-means.
 
 Após o agrupamento das observações, foi possível dividir o dataframe de acordo com os grupos gerados para facilitar as etapas seguintes, como por exemplo consolidar o volume de vendas mensalmente e transformar os dados no formato “timeseries” para a aplicação do modelo.
+
+Segue abaixo o volume de vendas mensal para cada categoria gerada:
+![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot.png?raw=true)
+![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot01.png?raw=true)
+![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot02.png?raw=true)
+![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot03.png?raw=true)
 
 ## Modelagem
 Devido as característica e tamanho da série temporal, o modelo utilizado foi o TBAT.
