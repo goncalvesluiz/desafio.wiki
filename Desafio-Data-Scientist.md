@@ -27,10 +27,36 @@ Segue abaixo o volume de vendas mensal para cada categoria gerada:
 ## Modelagem
 Devido as característica e tamanho da série temporal, o modelo utilizado foi o TBAT.
 "TBATS models are variations of an exponential smoothing state space model with a Box-Cox statistical transformation using ARMA (autoregressive and moving average) errors.  A TBATS model incorporates a trigonometric representation of seasonal components into the model." (De Livera et. all 2010).
+![](https://github.com/goncalvesluiz/desafio/blob/master/img_to_wiki/Rplot04.png?raw=true)
 
-Considerações Finais
+## Resultado
+É possível realizar a previsão de séries temporais no R com a função predict.
+Segue abaixo os resultados gerados da previsão de venda para os meses de Junho, Julho e Agosto de 2017 para cada uma das categorias.
+
+### Categoria 1
+Dados Observados:
+MÊS	VENDAS
+jun/16	366
+jul/16	470
+ago/16	334
+set/16	856
+out/16	608
+nov/16	931
+dez/16	773
+jan/17	643
+fev/17	493
+mar/17	623
+abr/17	340
+mai/17	677
+Previsão
+jun/17	518
+jul/17	843
+ago/17	840
+
+
+## Considerações Finais
 Em futuras análises, seria interessante também considerar variáveis nominais para a determinação das categorias, como “Canais de Venda” e “Forma de Pagamento”, como também informações geográficas de onde cada pedido foi feito, visto que isso pode otimizar a logística dos estoques.
-	A série de dados atual é de apenas um ano, com mais dados históricos é possível aplicar outros modelos estáticos que poderiam trabalhar melhor a sazonalidade das vendas.
+A série de dados atual é de apenas um ano, com mais dados históricos é possível aplicar outros modelos estáticos que poderiam trabalhar melhor a sazonalidade das vendas.
 
 
 
